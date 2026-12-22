@@ -1,0 +1,28 @@
+.button {
+  white-space: nowrap;
+  cursor: pointer;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  font-weight: 500;
+  padding: 14px 28px;
+  transition: background-color 0.2s ease;
+}
+
+.header__buttonsLogin {
+  background-color: transparent;
+  color: #6a0bff;
+}
+
+.header__buttonsLogin:hover {
+color: #380586;
+}
+
+.header__buttonsRegistration {
+  background-color: #6a0bff;
+  color: #fff;
+}
+
+.header__buttonsRegistration:hover {
+  background-color: #5509c9;
+}

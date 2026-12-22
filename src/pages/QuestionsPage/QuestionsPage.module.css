@@ -1,0 +1,9 @@
+.questionsPage {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  width: calc(100% - 32px);
+  max-width: 1216px;
+  margin: 41px auto;
+  gap: 20px;
+}

@@ -1,0 +1,10 @@
+.filters {
+  display: flex;
+  flex-direction: column;
+  flex-shrink: 0;
+  width: 392px;
+  padding: 24px;
+  border-radius: 24px;
+  background-color: #fff;
+}
+
