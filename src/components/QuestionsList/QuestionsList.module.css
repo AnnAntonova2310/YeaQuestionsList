@@ -7,3 +7,10 @@
   border-radius: 24px;
   background-color: #fff;
 }
+
+.questionsList__header {
+  padding-bottom: 17px;
+  border-bottom: 1px solid #e6e6e6;
+  font-size: 24px;
+  font-weight: 500;
+}
