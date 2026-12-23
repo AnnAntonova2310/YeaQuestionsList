@@ -1,0 +1,37 @@
+
+.questionCardHeader__header {
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.questionCardHeader__trigger {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  padding: 24px 16px;
+  gap: 12px;
+  border: none;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  background-color: transparent;
+  cursor: pointer;
+}
+
+.questionCardHeader__text {
+  position: relative;
+  padding-left: 16px;
+}
+
+.questionCardHeader__text::before {
+  content: '';
+  position: absolute;
+  width: 8px;
+  height: 8px;
+  top: 50%;
+  left: 0;
+  transform: translateY(-50%);
+  border-radius: 50%;
+  background-color: #5533ff;
+}

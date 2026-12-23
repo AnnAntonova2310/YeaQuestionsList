@@ -3,7 +3,7 @@ import { Button } from '../Button/Button';
 import styles from './Header.module.css';
 
 export function Header() {
-  function onClickHandler() {
+  function handleClick() {
     console.log('click');
   }
 
@@ -28,8 +28,8 @@ export function Header() {
           </ul>
         </nav>
         <div className={styles.header__buttons}>
-          <Button name="Вход" className="header__buttonsLogin" callback={onClickHandler} />
-          <Button name="Регистрация" className="header__buttonsRegistration" callback={onClickHandler} />
+          <Button name="Вход" className="header__buttonsLogin" callback={handleClick} />
+          <Button name="Регистрация" className="header__buttonsRegistration" callback={handleClick} />
         </div>
       </div>
     </header>

@@ -1,0 +1,43 @@
+.questionCardContent__content {
+  display: flex;
+  flex-direction: column;
+  padding: 0 16px 24px;
+  gap: 24px;
+}
+
+.questionCardContent__meta {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.questionCardContent__metaItem {
+  display: flex;
+  align-items: center;
+  padding: 6px 10px;
+  gap: 12px;
+  border-radius: 8px;
+  background-color: #f8f8f8;
+}
+
+.questionCardContent__metaValue {
+  padding: 2px 4px;
+  border-radius: 4px;
+  color: #fff;
+  background-color: #6a0bff;
+}
+
+.questionCardContent__answer {
+  line-height: 140%;
+}
+
+.questionCardContent__menu {
+  display: flex;
+  flex-shrink: 0;
+  justify-content: center;
+  align-items: center;
+  margin-left: auto;
+  border: none;
+  background-color: transparent;
+  cursor: pointer;
+}

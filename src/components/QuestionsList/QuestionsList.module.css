@@ -14,3 +14,9 @@
   font-size: 24px;
   font-weight: 500;
 }
+
+@media (max-width: 1024px) {
+  .questionsList {
+    width: 100%;
+  }
+}

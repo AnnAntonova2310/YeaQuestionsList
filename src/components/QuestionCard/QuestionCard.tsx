@@ -1,19 +1,27 @@
 import styles from './QuestionCard.module.css';
-import accordionOpened from '../../assets/accordeon-opened.svg';
-import accordionClosed from '../../assets/accordeon-closed.svg';
 import { useState } from 'react';
+import { QuestionCardHeader } from './QuestionCardHeader/QuestionCardHeader';
+import { QuestionCardContent } from './QuestionCardContent/QuestionCardContent';
 
-export function QuestionCard() {
+type QuestionCardPropsType = {
+  rating: number;
+  level: number;
+  title: string;
+  description: string;
+};
+
+export function QuestionCard({ rating, level, title, description }: QuestionCardPropsType) {
   const [isOpen, setIsOpen] = useState(false);
 
+  const handleClick = () => {
+    setIsOpen((prev) => !prev);
+  };
+
   return (
-    <div className={styles.questionCard}>
-      <h2 className={styles.questionCard__header}>
-        <button type="button" className={styles.questionCard__trigger} aria-expanded={isOpen}>
-          <span className={styles.questionCard__text}>Что такое Virtual DOM, и как он работает?</span>
-          <img src={isOpen ? accordionOpened : accordionClosed} alt="" />
-        </button>
-      </h2>
-    </div>
+    <article className={styles.questionCard}>
+      <QuestionCardHeader isOpen={isOpen} title={title} handleClick={handleClick} />
+
+      {isOpen && <QuestionCardContent rating={rating} level={level} description={description} />}
+    </article>
   );
 }
