@@ -39,6 +39,19 @@ export function QuestionsList() {
         rating={5}
         level={6}
         title="Что такое замыкание в JavaScript?"
+        code={`function createCounter() {
+  let count = 0;
+
+  return function () {
+    return ++count;
+  };
+}
+
+const counter = createCounter();
+
+console.log(counter()); // 1
+console.log(counter()); // 2
+console.log(counter()); // 3`}
         description="Замыкание — это комбинация функции и её лексического окружения. Благодаря замыканию функция сохраняет доступ к переменным внешней области видимости даже после завершения выполнения внешней функции. Замыкания используются для инкапсуляции данных, создания приватных переменных, каррирования и реализации функций высшего порядка."
       />
       <Pagination />

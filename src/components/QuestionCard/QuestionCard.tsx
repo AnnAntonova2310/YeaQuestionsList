@@ -7,10 +7,11 @@ type QuestionCardPropsType = {
   rating: number;
   level: number;
   title: string;
+  code?: string;
   description: string;
 };
 
-export function QuestionCard({ rating, level, title, description }: QuestionCardPropsType) {
+export function QuestionCard({ rating, level, title, code, description }: QuestionCardPropsType) {
   const [isOpen, setIsOpen] = useState(false);
 
   const handleClick = () => {
@@ -21,7 +22,7 @@ export function QuestionCard({ rating, level, title, description }: QuestionCard
     <article className={styles.questionCard}>
       <QuestionCardHeader isOpen={isOpen} title={title} handleClick={handleClick} />
 
-      {isOpen && <QuestionCardContent rating={rating} level={level} description={description} />}
+      {isOpen && <QuestionCardContent rating={rating} level={level} code={code} description={description} />}
     </article>
   );
 }
